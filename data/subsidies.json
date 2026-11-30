@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-29T01:31:36.565Z",
+ "fetchedAt": "2026-11-30T02:07:53.835Z",
  "items": [
   {
    "id": "a0W2x000005iqyXEAQ",
@@ -2467,6 +2467,23 @@
    "institution_name": "福島県中小企業特別高圧電気料金支援補助金"
   },
   {
+   "id": "a0WfQ000003xRGzUAM",
+   "name": "S-00010008",
+   "title": "【令和９年度・第１回】INPIT外国出願補助金",
+   "subsidy_catch_phrase": "中小企業者等の外国での特許、実用新案、意匠、商標の権利取得を支援します！",
+   "detail": "<p><strong style=\"color: rgb(0, 107, 255);\">■目的・概要</strong></p><p>外国における発明、実用新案考案、意匠又は商標の権利化に要する経費の一部を交付することで、外国における権利取得を促進させ、国際的な知的財産戦略の構築を支援します。</p><p><br></p><p><strong style=\"color: rgb(0, 107, 255);\">■補助対象者</strong></p><p>中小企業者及び試験研究機関等</p><p>※詳細は、公募要領等をご確認ください。</p><p><br></p><p><strong style=\"color: rgb(0, 107, 255);\">■問合せ先</strong></p><p>＜INPIT外国出願補助金事務局＞</p><p>受付時間 10：00～17：00（土日祝日及び12/29～1/3を除く。）</p><p>電話番号 03-3502-5424</p><p>お間違いのないよう十分ご注意ください。</p><p>メールアドレス info@gaikoku.inpit.go.jp</p><p>※INPIT外国出願補助金事務局は、一般社団法人発明推進協会が受託、運営しています。</p><p><br></p><p><strong style=\"color: rgb(0, 107, 255);\">■参照URL</strong></p><p>INPIT外国出願補助金HP</p><p>https://www.inpit.go.jp/shien/gaikoku/index.html</p><p><br></p><p><strong style=\"font-size: 14px; color: rgb(255, 0, 0);\">■注意事項</strong></p><p><strong style=\"font-size: 14px; color: rgb(255, 0, 0);\">※本補助金は【１社（者）１申請】です。複数案件の申請を希望する場合は、案件をまとめて申請してください。</strong></p><p><strong style=\"font-size: 14px; color: rgb(255, 0, 0);\">※申請フォーム内の担当者欄は、実際に申請作業を行う担当者名と連絡先をご入力ください。</strong></p><p><strong style=\"font-size: 14px; color: rgb(255, 0, 0);\">※応募申請後は、INPIT外国出願補助金事務局にて提出書類を確認し、不備・不足書類の修正・追加提出等をお願いすることがございます。公募期間が終了する直前になりますと、応募申請いただいた皆様が、これらにご対応いただくためのお時間を十分に確保できない恐れがございます。早目の応募申請に、ご協力をお願いいたします。</strong></p>",
+   "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい",
+   "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+   "target_area_search": "全国",
+   "target_number_of_employees": "300名以下",
+   "subsidy_rate": "1/2",
+   "subsidy_max_limit": 3000000,
+   "acceptance_start_datetime": "2026-11-30T01:00Z",
+   "acceptance_end_datetime": "2026-12-21T08:00Z",
+   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003xRGzUAM",
+   "institution_name": "INPIT外国出願補助金"
+  },
+  {
    "id": "a0WJ200000CDZ1GMAX",
    "name": "S-00009178",
    "title": "産業車両等の脱炭素化促進事業のうち、空港における脱炭素化促進事業③空港におけるEV・FCV型車両改造事業（二酸化炭素排出抑制対策事業費等補助金）",
@@ -3706,6 +3723,23 @@
    "acceptance_end_datetime": "2026-11-30T08:30Z",
    "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXyuMAH",
    "institution_name": "令和8年度 資源循環分野の脱炭素化促進事業"
+  },
+  {
+   "id": "a0WJ200000CDdemMAD",
+   "name": "S-00009552",
+   "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金①",
+   "subsidy_catch_phrase": null,
+   "detail": "<p><strong style=\"color: rgb(0, 111, 173);\">■目的・概要</strong></p><p><span style=\"font-size: 16px;\">本事業は、医療法人及び社会福祉法人等が、独立行政法人福祉医療機構から介護保険法（平成９年法第１２３号）第８条第２８項に規定する介護老人保健施設又は同条第２９項に規定する介護医療院の整備資金を借り入れることに伴い負担する借入金利子について、その軽減に要する経費の全部又は一部を補助することにより、東京都の区域（八王子市を除く区域をいう。）内において介護老人保健施設等の整備を促進し、かつ円滑な施設運営を図ることを目的とする。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■根拠法令</strong></p><p><span style=\"font-size: 16px;\">東京都介護老人保健施設等整備資金利子補給金交付実施要領</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■応募資格</strong></p><p><span style=\"font-size: 16px;\">医療法人、社会福祉法人、厚生労働省の定める介護老人保健施設又は介護医療院を開設できる者</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■地理条件</strong></p><p><span style=\"font-size: 16px;\">東京都の区域（八王子市を除く）</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■問合せ先</strong></p><p>公益財団法人東京都福祉保健財団</p><p>事業者支援部運営支援室　施設支援担当　小笠原</p><p>電話：０３ー３３４４－８６３５</p><p>問合せ時間　９：１５～１８：００　（※１２：００～１３：００を除く）</p><p>土日祝日、年末年始を除く</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■参照URL</strong></p><p><span style=\"font-size: 16px;\">https://www.fukushizaidan.jp</span></p>",
+   "use_purpose": "資金繰りを改善したい",
+   "industry": "医療、福祉",
+   "target_area_search": "東京都",
+   "target_number_of_employees": "従業員数の制約なし",
+   "subsidy_rate": null,
+   "subsidy_max_limit": 0,
+   "acceptance_start_datetime": "2026-11-29T23:00Z",
+   "acceptance_end_datetime": "2027-02-26T14:59Z",
+   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdemMAD",
+   "institution_name": "東京都介護老人保健施設等整備資金利子補給事業"
   },
   {
    "id": "a0WJ200000CDdL9MAL",
