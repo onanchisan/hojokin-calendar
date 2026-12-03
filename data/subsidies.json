@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-02T16:21:24.732Z",
+ "fetchedAt": "2026-12-03T20:41:18.111Z",
  "items": [
   {
    "id": "a0W2x000005iqyXEAQ",
@@ -1668,23 +1668,6 @@
    "institution_name": "乗降用リフト装置付バス利用支援補助金"
   },
   {
-   "id": "a0WJ200000CDbyjMAD",
-   "name": "S-00009407",
-   "title": "令和８年度ゼロエミッション船等の導入支援事業",
-   "subsidy_catch_phrase": "ゼロエミッション船等の導入を支援します。",
-   "detail": "<p><strong style=\"color: rgb(0, 111, 173); font-family: sans-serif; font-size: 14px;\">■目的・概要</strong></p><p class=\"ql-indent-1\"><span style=\"font-family: sans-serif; font-size: 14px;\">　水素、アンモニア、メタノール及び電力（バッテリー）を推進エネルギー源とする船舶（以下「ゼロエミッション船等」という。）に必要な装置（エンジン、燃料タンク、燃料供給システム等（以下「関連舶用機器等」という。）等の導入に係る事業（以下「間接補助事業」という。）に補助金を交付することにより、市場導入促進を通じて我が国海運業におけるCO2の排出削減及び世界に先駆けたゼロエミッション船等の需要創出を進めるとともに産業競争力強化・経済成長を図ることを目的とする。 </span></p><p><span style=\"font-family: sans-serif; font-size: 14px;\"> </span></p><p><strong style=\"color: rgb(0, 111, 173); font-family: sans-serif; font-size: 14px;\">■予算額</strong></p><p class=\"ql-indent-1\"><span style=\"font-family: sans-serif; font-size: 14px; color: rgb(24, 24, 24);\">151億円（初年度：12億円）</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-family: sans-serif; font-size: 14px;\">■補助率</strong></p><ul><li><span style=\"font-size: 12.8px;\">水素、アンモニア、電気（ハイブリッドを除く）を推進エネルギー源とする船舶に必要な装置の導入等に係る事業　1/2以内、</span></li><li><span style=\"font-size: 12.8px;\">メタノール、電気（ハイブリッドに限る）を推進エネルギー源とする船舶に必要な装置の導入に係る事業　1/3以内</span></li><li><span style=\"font-size: 12.8px;\">ゼロエミッション船等の建造において、GX推進のためのグリーン鉄を船体構造等に導入する事業　定額（GX推進のためのグリーン鉄の使用量（t）に6万円を乗じた額に補助率（1/2。ただしGX推進のためのグリーン鉄に係るGX率先実行宣言を行った者は2/3）を乗じて得た額。）</span></li></ul><p><strong style=\"color: rgb(0, 111, 173); font-family: sans-serif; font-size: 14px;\">■地理条件</strong></p><p class=\"ql-indent-1\"><span style=\"font-family: sans-serif; font-size: 14px;\">全国の事業者が対象</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-family: sans-serif; font-size: 14px;\">■事業期間</strong></p><p class=\"ql-indent-1\"><span style=\"font-family: sans-serif; font-size: 14px; color: rgb(24, 24, 24);\">令和8年8月24日　〜　令和13年1月31日</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-family: sans-serif; font-size: 14px;\">■間接補助事業</strong></p><p class=\"ql-indent-1\"><span style=\"font-family: sans-serif; font-size: 14px;\">ゼロエミッション船等の建造において、GXの推進のため、(i)関連舶用機器等を導入する事業、又は、(ii)グリーン鉄を船体構造等に導入（ただし、上記(i)の事業と同時に実施する場合に限る。）する事業。</span></p><p class=\"ql-indent-1\"><span style=\"font-family: sans-serif; font-size: 14px;\">なお、ゼロエミッション船等の建造において、水素、アンモニア、メタノール及び電力（バッテリー）を推進エネルギー源とさせるために必要となる関連舶用機器等を新規導入に係る事業であること。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-family: sans-serif; font-size: 14px;\">■応募受付期間</strong></p><p class=\"ql-indent-1\"><span style=\"font-family: sans-serif; font-size: 14px;\">令和８年８月２４日（月）～令和８年１２月３日（木）正午まで</span></p><p class=\"ql-indent-1\"><span style=\"font-family: sans-serif; font-size: 14px;\"> ※上記期間にjGrantsより、申請を実施し、完了させること。</span></p><p><strong style=\"color: rgb(0, 111, 173); font-family: sans-serif; font-size: 14px;\">■応募方法</strong></p><p class=\"ql-indent-1\"><span style=\"font-family: sans-serif; font-size: 14px;\">応募に際しては、以下の手順に従って、執拗な申請書類を作成の上、上記期間内に補助金申請システム「jGrants」にて、申請してください。</span></p><p class=\"ql-indent-1\"><span style=\"font-family: sans-serif; font-size: 14px;\">（１）申請者登録</span></p><p class=\"ql-indent-2\"><span style=\"font-family: sans-serif; font-size: 14px;\"> 最初に、下記の申請者登録HPにて、申請者登録を",
-   "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい",
-   "industry": "運輸業、郵便業",
-   "target_area_search": "全国",
-   "target_number_of_employees": "従業員数の制約なし",
-   "subsidy_rate": "補助金サマリーに記述",
-   "subsidy_max_limit": 0,
-   "acceptance_start_datetime": "2026-08-24T05:00Z",
-   "acceptance_end_datetime": "2026-12-03T03:00Z",
-   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyjMAD",
-   "institution_name": "脱炭素成長型経済構造移行推進対策費補助金（ゼロエミッション船等の導入支援事業）"
-  },
-  {
    "id": "a0WJ200000CDbyzMAD",
    "name": "S-00009411",
    "title": "橿原市業務改善支援補助金",
@@ -1751,23 +1734,6 @@
    "acceptance_end_datetime": "2026-10-28T14:59Z",
    "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDc0YMAT",
    "institution_name": "令和８年度都市ガス分野の災害対応・レジリエンス強化にかかる支援事業費補助金"
-  },
-  {
-   "id": "a0WfQ000004MP0fUAG",
-   "name": "S-00010079",
-   "title": "東京都生産性向上・職場環境整備等支援事業補助金　消費税仕入控除税額報告",
-   "subsidy_catch_phrase": null,
-   "detail": "<p><strong style=\"color: rgb(0, 111, 173);\">■目的・概要</strong></p><p>　本事業は、人材確保が喫緊の課題となっている中で、限られた人員でより効率的に業務を行う環境の整備費用に相当する金額を、補助金として支給することにより、業務の生産性を向上させ、職員の処遇改善につなげることを目的としている。</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■支給対象医療機関</strong></p><p>令和7年3月31日時点でベースアップ評価料を届け出ている病院、有床診療所（医科・歯科）、無床診療所（医科・歯科）及び訪問看護ステーション</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■対象事業</strong></p><p>令和6年4月1日から令和8年3月31日までの間に、以下の業務効率化や職員の処遇改善を図る場合（いずれか（複数可））に所要の経費に相当する補助金を支給します。</p><p>１　ICT機器等の導入による業務効率化</p><p>２　タスクシフト・シェアによる業務効率化</p><p>３　給付金を活用した更なる賃上げ</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■支給額の算定方法</strong></p><p><span style=\"color: rgb(0, 0, 0);\">１　病院・有床診療所（医科・歯科）</span></p><p><span style=\"color: rgb(0, 0, 0);\">　　許可病床数×4万円</span></p><p><span style=\"color: rgb(0, 0, 0);\">　　※4床以下の場合は18万円</span></p><p><span style=\"color: rgb(0, 0, 0);\">２　無床診療所（医科・歯科）・訪問看護ステーション</span></p><p><span style=\"color: rgb(0, 0, 0);\">　　1施設　18万円</span></p><p><span style=\"color: rgb(0, 0, 0);\">※いずれの場合も補助率は10分の10</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■問合せ先</strong></p><p><span style=\"color: rgb(0, 0, 0);\">郵送先：〒163-8001　新宿区西新宿二丁目8番1号</span></p><p><span style=\"color: rgb(0, 0, 0);\">東京都保健医療局医療政策部医療人材課人材計画担当　</span></p><p><span style=\"color: rgb(0, 0, 0);\">E-mail：S1150404@section.metro.tokyo.jp</span></p><p>★問い合わせフォーム　<a href=\"https://logoform.jp/form/tmgform/1919990\" rel=\"noopener noreferrer\" target=\"_blank\">https://logoform.jp/form/tmgform/1919990</a></p>",
-   "use_purpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい",
-   "industry": "医療、福祉",
-   "target_area_search": "東京都",
-   "target_number_of_employees": "従業員数の制約なし",
-   "subsidy_rate": "10分の10",
-   "subsidy_max_limit": 0,
-   "acceptance_start_datetime": "2026-04-01T00:00Z",
-   "acceptance_end_datetime": "2027-05-31T14:59Z",
-   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MP0fUAG",
-   "institution_name": "東京都生産性向上・職場環境整備等支援事業補助金　消費税仕入控除税額報告"
   },
   {
    "id": "a0WJ200000CDXmVMAX",
@@ -2057,6 +2023,23 @@
    "acceptance_end_datetime": "2027-02-26T08:00Z",
    "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYCmMAP",
    "institution_name": "【堺市】余剰電力等活用型太陽光発電設備整備事業（堺エネルギー地産地消プロジェクト推進事業補助金）"
+  },
+  {
+   "id": "a0WfQ000004OKWLUA4",
+   "name": "S-00010099",
+   "title": "東京都生産性向上・職場環境整備等支援事業補助金_消費税仕入控除税額報告",
+   "subsidy_catch_phrase": null,
+   "detail": "<p><strong style=\"color: rgb(0, 111, 173);\">■目的・概要</strong></p><p>　本事業は、人材確保が喫緊の課題となっている中で、限られた人員でより効率的に業務を行う環境の整備費用に相当する金額を、補助金として支給することにより、業務の生産性を向上させ、職員の処遇改善につなげることを目的としている。</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■支給対象医療機関</strong></p><p>令和7年3月31日時点でベースアップ評価料を届け出ている病院、有床診療所（医科・歯科）、無床診療所（医科・歯科）及び訪問看護ステーション</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■対象事業</strong></p><p>令和6年4月1日から令和8年3月31日までの間に、以下の業務効率化や職員の処遇改善を図る場合（いずれか（複数可））に所要の経費に相当する補助金を支給します。</p><p>１　ICT機器等の導入による業務効率化</p><p>２　タスクシフト・シェアによる業務効率化</p><p>３　給付金を活用した更なる賃上げ</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■支給額の算定方法</strong></p><p><span style=\"color: rgb(0, 0, 0);\">１　病院・有床診療所（医科・歯科）</span></p><p><span style=\"color: rgb(0, 0, 0);\">　　許可病床数×4万円</span></p><p><span style=\"color: rgb(0, 0, 0);\">　　※4床以下の場合は18万円</span></p><p><span style=\"color: rgb(0, 0, 0);\">２　無床診療所（医科・歯科）・訪問看護ステーション</span></p><p><span style=\"color: rgb(0, 0, 0);\">　　1施設　18万円</span></p><p><span style=\"color: rgb(0, 0, 0);\">※いずれの場合も補助率は10分の10</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■問合せ先</strong></p><p><span style=\"color: rgb(0, 0, 0);\">郵送先：〒163-8001　新宿区西新宿二丁目8番1号</span></p><p><span style=\"color: rgb(0, 0, 0);\">東京都保健医療局医療政策部医療人材課人材計画担当　</span></p><p><span style=\"color: rgb(0, 0, 0);\">E-mail：S1150404@section.metro.tokyo.jp</span></p><p>★問い合わせフォーム　<a href=\"https://logoform.jp/form/tmgform/1919990\" rel=\"noopener noreferrer\" target=\"_blank\">https://logoform.jp/form/tmgform/1919990</a></p>",
+   "use_purpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい",
+   "industry": "医療、福祉",
+   "target_area_search": "東京都",
+   "target_number_of_employees": "従業員数の制約なし",
+   "subsidy_rate": "10分の10",
+   "subsidy_max_limit": 0,
+   "acceptance_start_datetime": "2026-04-01T00:00Z",
+   "acceptance_end_datetime": "2027-05-31T14:59Z",
+   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004OKWLUA4",
+   "institution_name": "東京都生産性向上・職場環境整備等支援事業補助金　消費税仕入控除税額報告"
   },
   {
    "id": "a0WJ200000CDd5XMAT",
@@ -3451,23 +3434,6 @@
    "acceptance_end_datetime": "2027-01-28T15:00Z",
    "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa1RMAT",
    "institution_name": "都型放課後等デイサービス事業"
-  },
-  {
-   "id": "a0WfQ0000047V4oUAE",
-   "name": "S-00010040",
-   "title": "「ナトリウムイオン電池に関する技術（特許）動向調査」の公募",
-   "subsidy_catch_phrase": null,
-   "detail": "<p><span style=\"font-size: 16px;\">国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）は、「ナトリウムイオン電池に関する技術（特許）動向調査」の実施者を広く一般に公募いたします。本件について受託を希望する方は、NEDO HPをご確認いただき御応募ください。</span></p><p><a href=\"https://www.nedo.go.jp/koubo/DA2_100359.html\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 16px;\">https://www.nedo.go.jp/koubo/DA2_100359.html</a></p>",
-   "use_purpose": "研究開発・実証事業を行いたい",
-   "industry": "学術研究、専門・技術サービス業",
-   "target_area_search": "全国",
-   "target_number_of_employees": "従業員数の制約なし",
-   "subsidy_rate": null,
-   "subsidy_max_limit": 0,
-   "acceptance_start_datetime": "2026-11-20T01:00Z",
-   "acceptance_end_datetime": "2026-12-03T03:00Z",
-   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000047V4oUAE",
-   "institution_name": "P26002_革新型蓄電池技術開発・高度解析事業"
   },
   {
    "id": "a0WfQ0000043Od4UAE",
